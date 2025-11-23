@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: #8B4513;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.main {
+    width: 100%;
+    max-width: 450px;
+}
+
+.box {
+    background: #F5F5DC;
+    padding: 30px;
+    border-radius: 30px;
+}
+
+.top {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #8B4513;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.difficulty-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.difficulty-btn {
+    padding: 8px 15px;
+    background: #D2B48C;
+    color: #8B4513;
+    border: none;
+    border-radius: 15px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.difficulty-btn.active {
+    background: #8B4513;
+    color: white;
+}
+
+.difficulty-btn:hover {
+    background: #A0522D;
+    color: white;
+}
+
+.count {
+    color: #8B4513;
+    font-size: 14px;
+}
+
+.card {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+}
+
+.word {
+    font-size: 36px;
+    color: #8B4513;
+    font-weight: bold;
+}
+
+.input-box {
+    margin-bottom: 15px;
+}
+
+#text {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    background: white;
+    font-size: 16px;
+    text-align: center;
+}
+
+.msg {
+    padding: 12px;
+    margin: 15px 0;
+    text-align: center;
+    min-height: 20px;
+    border-radius: 8px;
+}
+
+.msg.good {
+    background: #F0FFF0;
+    color: #006400;
+}
+
+.msg.bad {
+    background: #FFF0F0;
+    color: #8B0000;
+}
+
+.btn {
+    width: 100%;
+    background: #8B4513;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.name {
+    display: block;
+    color: #666;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.num {
+    display: block;
+    font-size: 20px;
+    color: #8B4513;
+    font-weight: bold;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.popup-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #F5F5DC;
+    padding: 30px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 20px;
+}
+
+.popup-box h2 {
+    color: #8B4513;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.results {
+    margin: 20px 0;
+}
+
+.line {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #D2B48C;
+}
+
+.line.main {
+    font-weight: bold;
+    color: #8B4513;
+    border-bottom: none;
+}
+
+.final {
+    padding: 15px;
+    margin: 20px 0;
+    text-align: center;
+    background: white;
+    border-radius: 10px;
+}
+
+.final.great {
+    color: #006400;
+    background: #F0FFF0;
+}
+
+.final.good {
+    color: #8B4513;
+    background: #FFF8DC;
+}
+
+.final.average {
+    color: #8B0000;
+    background: #FFE4E1;
+}
+
+@media (max-width: 480px) {
+    .box {
+        padding: 25px;
+    }
+    
+    .top {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .difficulty-buttons {
+        flex-wrap: wrap;
+    }
+    
+    .difficulty-btn {
+        flex: 1;
+        min-width: 100px;
+    }
+    
+    .word {
+        font-size: 36px;
+    }
+    
+    .popup-box {
+        padding: 25px;
+    }
+}

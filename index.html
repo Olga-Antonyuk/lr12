@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вчитель слів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="box">
+            <div class="top">
+                <h1>Вчимо слова</h1>
+                <div class="difficulty-buttons">
+                    <button class="difficulty-btn active" data-level="easy">Початковий</button>
+                    <button class="difficulty-btn" data-level="medium">Середній</button>
+                    <button class="difficulty-btn" data-level="hard">Складний</button>
+                </div>
+                <div class="count" id="count">1 з 10</div>
+            </div>
+
+            <div class="card">
+                <div class="word" id="word">apple</div>
+            </div>
+
+            <div class="input-box">
+                <input type="text" id="text" placeholder="Напишіть переклад...">
+            </div>
+
+            <div class="msg" id="msg"></div>
+
+            <button class="btn" id="btn">Далі</button>
+
+            <div class="stats">
+                <div class="stat">
+                    <span class="name">Вірно:</span>
+                    <span class="num" id="ok">0</span>
+                </div>
+                <div class="stat">
+                    <span class="name">Помилки:</span>
+                    <span class="num" id="bad">0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="popup" id="popup">
+        <div class="popup-box">
+            <h2>Результат</h2>
+            
+            <div class="results">
+                <div class="line">
+                    <span>Вірно:</span>
+                    <span id="res-ok">0</span>
+                </div>
+                <div class="line">
+                    <span>Помилки:</span>
+                    <span id="res-bad">0</span>
+                </div>
+                <div class="line main">
+                    <span>Результат:</span>
+                    <span id="proc">0%</span>
+                </div>
+            </div>
+
+            <div class="final" id="final"></div>
+
+            <button class="btn" id="again">Знову</button>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
